@@ -21,4 +21,4 @@ Store the receipt time from the host's monotonic clock. Classify missing or expi
 
 The reference covers telemetry parsing and host state. A future transport needs a delivery cadence, stale-data timeout, and recovery behavior verified against captured snapshots. A physical implementation needs separate validation of output qualification, load limits, reserve energy, and fault signaling.
 
-This standalone repository preserves the host-only scaffold from [the original UPS directory](https://github.com/squirelworks/international-squirrel-machines/tree/1e7f6c93bb9fa88a6060b67d5cb8532861da5914/ups). CI verifies exact telemetry source equivalence and records the host status outputs in `ups-telemetry-parity`. The source UPS directory contains no firmware, CAD, fabrication files, or mechanical designs.
+This standalone repository preserves the host-only scaffold from [the original UPS directory](https://github.com/squirelworks/international-squirrel-machines/tree/1e7f6c93bb9fa88a6060b67d5cb8532861da5914/ups). The source UPS directory contains no firmware, CAD, fabrication files, or mechanical designs.
